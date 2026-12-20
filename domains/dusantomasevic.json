@@ -3,6 +3,6 @@
     "username": "dusan-tomasevic"
   },
   "records": {
-    "CNAME": "dusan-tomasevic-portfolio.onrender.com"
+    "A": ["216.24.57.1"]
   }
 }
